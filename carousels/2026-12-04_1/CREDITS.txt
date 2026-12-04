@@ -1,0 +1,7 @@
+hook: File:A beautiful wing view, surfing the clouds above the UK..jpg by Scglossop1 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:A_beautiful_wing_view,_surfing_the_clouds_above_the_UK..jpg
+n1: File:Airbus A350 A7-ALD Rolls-Royce Trent XWB.jpg by Captainm (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Airbus_A350_A7-ALD_Rolls-Royce_Trent_XWB.jpg
+n2: File:BA0025 G-CIVX Fuel Jettison.JPG by Reedy (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:BA0025_G-CIVX_Fuel_Jettison.JPG
+n3: File:787 wing bend (6333385705).jpg by BriYYZ from Toronto, Canada (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:787_wing_bend_(6333385705).jpg
+n4: File:Economy class cabin of B-6969 (20191225091049).jpg by N509FZ (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Economy_class_cabin_of_B-6969_(20191225091049).jpg
+n5: File:Boeing 757-200 flight deck.jpg by Bill Abbott (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Boeing_757-200_flight_deck.jpg
+cta: File:Ethiopian Airlines Boeing 767-3BG(ER) ET-AMF 140621 ARN.jpg by Anders Nilsson (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Ethiopian_Airlines_Boeing_767-3BG(ER)_ET-AMF_140621_ARN.jpg

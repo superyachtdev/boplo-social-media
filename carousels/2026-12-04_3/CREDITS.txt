@@ -1,0 +1,7 @@
+hook: File:Branta canadensis, Canada Geese in flight, Great Meadows National Wildlife Refuge.jpg by liz west (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Branta_canadensis,_Canada_Geese_in_flight,_Great_Meadows_National_Wildlife_Refuge.jpg
+n1: File:Geese flying over River Yar, Freshwater, Isle of Wight, England.jpg by ITookSomePhotos (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Geese_flying_over_River_Yar,_Freshwater,_Isle_of_Wight,_England.jpg
+n2: File:Canada geese over Tuntorp.jpg by W.carter (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Canada_geese_over_Tuntorp.jpg
+n3: File:Canada geese flying.jpg by Moxfyre (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Canada_geese_flying.jpg
+n4: File:Two men removing the bird from the front glass of plane after bird strikes a plane.jpg by U.S. Fish and Wildlife Service (Public domain) https://commons.wikimedia.org/wiki/File:Two_men_removing_the_bird_from_the_front_glass_of_plane_after_bird_strikes_a_plane.jpg
+n5: File:Quadcopter camera drone in flight.jpg by Josh Sorenson (CC0) https://commons.wikimedia.org/wiki/File:Quadcopter_camera_drone_in_flight.jpg
+cta: File:Hamburg Airport Eurowings Airbus A321-251NX D-AEEA (DSC04996).jpg by MarcelX42 (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Hamburg_Airport_Eurowings_Airbus_A321-251NX_D-AEEA_(DSC04996).jpg

@@ -1,0 +1,11 @@
+5 things pilots do when they smell smoke. On 1 Dec, Caribbean Airlines BW216, an ATR 72 from Barbados, declared an emergency for smoke in the cockpit, diverted to Guyana's closer main airport and landed 9 minutes later. All 66 people on board got off safely.
+
+1. First sign of an electrical fire? Usually the distinct smell of burning insulation. Check circuit breakers, instruments, avionics and lights to find the faulty circuit (Airplane Flying Handbook ch. 18).
+2. Can't find it? If flight conditions permit, turn off the battery master and alternator/generator to remove the source. Anything already burning may keep burning (AFH ch. 18).
+3. Engine fire? Unless your POH says otherwise, cut the fuel: mixture to idle cutoff, fuel selector OFF, ignition left ON to burn the remaining fuel. Never try a restart (AFH ch. 18).
+4. Smoke gets worse with the vents open? Close them right away. The airflow may be feeding the fire, or the fire may be in the heating system. Use the extinguisher first, then vent (AFH ch. 18).
+5. Divert or press on? Land as soon as possible. In an emergency requiring immediate action, the pilot in command may deviate from any rule to the extent needed (14 CFR 91.3(b)).
+
+What would you switch off first? Practice emergencies before your checkride: search Boplo Flight on the App Store.
+
+#studentpilot #pilot #pilottraining #avgeek #flightschool #checkride #aviationsafety #privatepilot #aviation

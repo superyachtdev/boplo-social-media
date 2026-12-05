@@ -1,0 +1,7 @@
+hook: File:CESSNA 172 landing at Meadowlark Airport at sunset.jpg by JAGRAFXWIK (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:CESSNA_172_landing_at_Meadowlark_Airport_at_sunset.jpg
+n1: File:Pilot log book.jpeg by Sanjay_ach (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Pilot_log_book.jpeg
+n2: File:University of NSW flight training hangar.JPG by YSSYguy at English Wikipedia (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:University_of_NSW_flight_training_hangar.JPG
+n3: File:Snowy sunset for this cessna (365370780).jpg by Cory W. Watts from Madison, Wisconsin, United States of America (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Snowy_sunset_for_this_cessna_(365370780).jpg
+n4: File:The King Air at night (269050085).jpg by Shawn from Airdrie, Canada (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:The_King_Air_at_night_(269050085).jpg
+n5: File:Flight training cockpit-1.jpg by Matthew Piatt from Seattle, WA, USA (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Flight_training_cockpit-1.jpg
+cta: File:Atlantic flight training G-CGBP DA40 CVT (40912192282).jpg by Rob Hodgkins (CC BY-SA 2.0) https://commons.wikimedia.org/wiki/File:Atlantic_flight_training_G-CGBP_DA40_CVT_(40912192282).jpg

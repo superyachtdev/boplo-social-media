@@ -1,0 +1,7 @@
+hook: File:9Y-TTC ATR 72-600 Caribbean Airlines BGI 20.11.25 (54964179768).jpg by Colin Cooke Photo (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:9Y-TTC_ATR_72-600_Caribbean_Airlines_BGI_20.11.25_(54964179768).jpg
+n1: File:DFC 5862 Overhead control panels and circuit breakers on the cockpit ceiling photographed inside an aircraft at Khao Chi Chan Chon Buri Thailand.jpg by PattayaPatrol (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:DFC_5862_Overhead_control_panels_and_circuit_breakers_on_the_cockpit_ceiling_photographed_inside_an_aircraft_at_Khao_Chi_Chan_Chon_Buri_Thailand.jpg
+n2: File:Cessna 182 Cockpit.jpg by Stahlkocher (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Cessna_182_Cockpit.jpg
+n3: File:Cessna 152 Engine, Left Side.jpg by Brian Burger from Victoria, Canada (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Cessna_152_Engine,_Left_Side.jpg
+n4: File:Ilyushin Il-14 cockpit fire extinguisher.JPG by BrokenSphere (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Ilyushin_Il-14_cockpit_fire_extinguisher.JPG
+n5: File:Airport Fire Truck.jpg by Monaam Ben Fredj (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Airport_Fire_Truck.jpg
+cta: File:9Y-TTA ATR 72-600 Caribbean Airlines BGI 20.11.25 (54976717464).jpg by Colin Cooke Photo (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:9Y-TTA_ATR_72-600_Caribbean_Airlines_BGI_20.11.25_(54976717464).jpg

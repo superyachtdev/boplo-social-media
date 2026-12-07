@@ -1,0 +1,11 @@
+5 questions about losing cabin pressure. On Sunday 6 Dec, British Airways BA892, an A320 from London Heathrow to Sofia, lost cabin pressure at about 35,000 ft northwest of Munich. The crew squawked 7700, made an emergency descent to 8,000 ft and landed safely in Munich about 40 minutes later.
+
+1. How long do you have at 35,000 ft? After a rapid decompression, the FAA's average time of useful consciousness there is just 15 to 30 seconds (FAA AC 61-107B).
+2. When do the masks drop? On jets certified above 30,000 ft, passenger oxygen masks must be presented automatically before the cabin pressure altitude passes 15,000 ft (14 CFR 25.1447(c)(1)).
+3. What does hypoxia feel like? Often like nothing is wrong. Signs include euphoria, headache, tingling, tunnel vision and slower reactions, which is why pilots train to learn their own symptoms (PHAK ch. 17).
+4. Why dive so fast? An emergency descent gets the plane down as fast as it safely can, to air you can breathe. A sudden loss of pressurization is one of the reasons to fly one (Airplane Flying Handbook ch. 18).
+5. What code do they squawk? 7700, the emergency code, which flags the plane on radar screens (AIM 6-2-2).
+
+Would you pass? Emergencies come up on every checkride: search Boplo Flight on the App Store.
+
+#studentpilot #pilot #pilottraining #avgeek #flightschool #checkride #aviationsafety #privatepilot #aviation

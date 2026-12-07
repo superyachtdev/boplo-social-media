@@ -1,0 +1,7 @@
+hook: File:Flight data recorder displayed at HAL Museum 7893.JPG by Rameshng (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Flight_data_recorder_displayed_at_HAL_Museum_7893.JPG
+n1: File:Flightrecorders.JPG by YSSYguy (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Flightrecorders.JPG
+n2: File:DFC 5893 A vintage airliner on display at Khao Chi Chan its blue-and-white tail and rear engine framed by a visitor stairway under a clear sky.jpg by PattayaPatrol (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:DFC_5893_A_vintage_airliner_on_display_at_Khao_Chi_Chan_its_blue-and-white_tail_and_rear_engine_framed_by_a_visitor_stairway_under_a_clear_sky.jpg
+n3: File:Cockpit voice recorder of N722BD, 3 of 4.jpg by NTSB (Public domain) https://commons.wikimedia.org/wiki/File:Cockpit_voice_recorder_of_N722BD,_3_of_4.jpg
+n4: File:Navy Towed Pinger Locator.jpg by U.S. Navy (Public domain) https://commons.wikimedia.org/wiki/File:Navy_Towed_Pinger_Locator.jpg
+n5: File:CVR in NTSB Lab (33406167018).jpg by National Transportation Safety Board (Public domain) https://commons.wikimedia.org/wiki/File:CVR_in_NTSB_Lab_(33406167018).jpg
+cta: File:Flight Data Recorders at IWM Duxford.jpg by MoorwaySouth (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Flight_Data_Recorders_at_IWM_Duxford.jpg

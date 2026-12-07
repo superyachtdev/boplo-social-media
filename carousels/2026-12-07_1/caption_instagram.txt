@@ -1,0 +1,11 @@
+5 secrets of the black box. The first one is hiding in plain sight.
+
+1. Is the black box black? No. Every flight recorder container must be bright orange or bright yellow, with reflective tape so searchers can find it in wreckage or underwater (14 CFR 25.1457(g)).
+2. Where does it sit? Usually near the tail. The rule says the recorder must be mounted as far aft as practicable, to give it the best chance of surviving impact and fire (14 CFR 25.1457(e)).
+3. How tough is it? The crash-protected memory must survive a 3,400 g impact, a 5,000 lb crush and a 1,100 °C fire for 60 minutes (EUROCAE ED-112A).
+4. What if it sinks? An underwater locator beacon switches on in water and pings at 37.5 kHz. Current beacons must last at least 90 days, up from 30 (FAA TSO-C121b).
+5. How much does it hear? Older cockpit voice recorders keep a rolling 2 hours. US airliners built since May 2025 must keep 25 hours, and older ones must follow by 2030 (14 CFR 121.359).
+
+Which one surprised you most? Curious how planes really work? Search Boplo Flight on the App Store.
+
+#studentpilot #pilot #pilottraining #avgeek #flightschool #aviation #blackbox #aviationfacts #pilotlife

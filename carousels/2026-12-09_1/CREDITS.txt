@@ -1,0 +1,7 @@
+hook: File:Interior of Cathay Pacific B-HLO in August 2019.jpg by MMESLKS HOWQ (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Interior_of_Cathay_Pacific_B-HLO_in_August_2019.jpg
+n1: File:Cellular Telephone Tower - Knoxville, Tennessee - May 26, 2014.jpg by David Ratledge (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Cellular_Telephone_Tower_-_Knoxville,_Tennessee_-_May_26,_2014.jpg
+n2: File:Lufthansa LH1993 1.jpg by Yuekang (CC BY-SA 4.0) https://commons.wikimedia.org/wiki/File:Lufthansa_LH1993_1.jpg
+n3: File:Delta A220-100 landing in the fog on Runway 22L at Boston.jpg by 4300streetcar (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Delta_A220-100_landing_in_the_fog_on_Runway_22L_at_Boston.jpg
+n4: File:Emirates A380 seat-back screen with tail camera.jpg by timsdad (CC BY-SA 3.0) https://commons.wikimedia.org/wiki/File:Emirates_A380_seat-back_screen_with_tail_camera.jpg
+n5: File:Seats and tray tables.jpg by Douglas Perkins (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Seats_and_tray_tables.jpg
+cta: File:Lufthansa 787 economy.jpg by Cityswift (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Lufthansa_787_economy.jpg

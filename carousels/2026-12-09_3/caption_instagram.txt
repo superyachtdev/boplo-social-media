@@ -1,0 +1,11 @@
+5 questions about switching airports mid-flight. On Tuesday 8 Dec, United flight 875, a Boeing 777-200ER from San Francisco to Tokyo Haneda, declared an emergency over the Pacific after an engine-related mechanical issue. It turned toward Anchorage, then King Salmon, and finally landed safely in Fairbanks with 252 passengers and 13 crew. Could you make the call?
+
+1. What forces a diversion? The FAA lists three causes: unpredicted weather, a system malfunction, or poor preflight planning (PHAK ch. 16).
+2. When do you pick backup airports? Before you take off. For any flight away from the vicinity of an airport, preflight action includes knowing the alternatives available if the planned flight can't be completed, so check the chart for airports along your route (14 CFR 91.103, PHAK ch. 16).
+3. Emergency: do the math or turn? Turn first. In an emergency, divert promptly toward your alternate. Trying to finish all the plotting first may only make a real emergency worse (PHAK ch. 16, Private Pilot ACS).
+4. Need a heading fast? Lay a straightedge across the compass rose around a nearby VOR on your chart. VOR radials point outbound from the station, so you may need the reciprocal (PHAK ch. 16).
+5. On course, now what? Note the time, then work out heading, groundspeed, arrival time and fuel. On the checkride you must also hold altitude within 200 ft and heading within 15 degrees (PHAK ch. 16, Private Pilot ACS).
+
+Diversion is tested on every private pilot checkride: search Boplo Flight on the App Store.
+
+#studentpilot #pilot #pilottraining #avgeek #flightschool #checkride #privatepilot #aviation #pilotlife
